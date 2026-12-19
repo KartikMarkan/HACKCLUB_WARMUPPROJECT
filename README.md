@@ -67,7 +67,7 @@ Here are all the remaining pictures + STEP files!
 
 Wiring Diagram: 
 
-![This is eight image](images/WIRINgDIAGRAMWARMUPPROJECT.jpeg)
+![This is eight image](images/WIRINgDIAGRAMWARMUPPROJECT.png)
 
 Onshape Link: 
 
