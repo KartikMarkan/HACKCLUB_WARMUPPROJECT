@@ -65,11 +65,14 @@ Here are all the remaining pictures + STEP files!
 
 ![This is seventh image](images/image7.jpeg)
 
+Wiring Diagram: 
 
-Onshape 3D Model: 
+![This is eight image](images/WIRINgDIAGRAMWARMUPPROJECT.jpeg)
 
+Onshape Link: 
 
-Onsahpe Link: https://cad.onshape.com/documents/71bfa526d76e11b1930fcc82/w/508dad3e28d479954144cf39/e/e72498d6856ed9d64ffcb6cc
+https://cad.onshape.com/documents/8e826e0ce4418fe55aee9b12/w/3a4b733051f3cb500121b98d/e/2f780a164ebdf4b019560477?renderMode=0&uiState=6b26065fb4db8ff7be5371e0
+
 Anyways, thanks for reading through my readme!
 
 <p align="center">
